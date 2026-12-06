@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.32
+
+- Update connector image to `sha256:aeba68ef499d8cfc7f1a5045fe27e6bbc1505e740da1b08fcbcf9fea0610e708`.
+
 ## 1.0.31
 
 - Update connector image to `sha256:3abed4417927620d554511616fe9e2eaa7bd18b535cc5433bb14e1732d543c1f`.
