@@ -4,7 +4,7 @@ ARG BUILD_FROM
 # (multi-arch amd64+arm64, cosign-signed + Trivy-scanned by Airlock CI). A native
 # per-arch build pulls the matching platform automatically. Pinned by digest for
 # reproducible builds; the connector-bump workflow repins + releases on updates.
-FROM ghcr.io/pbiester/airlock-connector@sha256:1182a4843f64ef51919ff1b544cba48a3433bd3793bd24fac1b060e6b5d57e20 AS connector
+FROM ghcr.io/pbiester/airlock-connector@sha256:2c002230d9c6229443fdaa99650854a7e8cd2509b07cad13845a26ba676b217b AS connector
 
 FROM ${BUILD_FROM}
 
