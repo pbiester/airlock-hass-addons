@@ -10,7 +10,7 @@ FROM ghcr.io/pbiester/airlock-connector@sha256:805b5ca515b0bf486348cb198c2bbab68
 # The pin belongs here, not in a build.yaml: the Supervisor's schema for build_from
 # takes no digest, and it then builds on its own unpinned default base with only a
 # warning in its log (so it was from 2026-07-05 until 1.0.38).
-FROM ghcr.io/hassio-addons/base:21.1.1@sha256:862209aff748649e600fc995449849739edc9777e28ffd0b24cf37bc4f39e9fd
+FROM ghcr.io/hassio-addons/base:22.0.0@sha256:126144576d12ebb4482d79095dd04065d506a51e35059237d01d6ce76991575b
 
 LABEL org.opencontainers.image.title="Airlock Connector" \
       org.opencontainers.image.description="Home/LAN end of an Airlock tunnel for Home Assistant" \

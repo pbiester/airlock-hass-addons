@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.39
+
+- Update the base image to 22.0.0 (Alpine 3.25).
+
 ## 1.0.38
 
 - Build on the pinned community base image 21.1.1. The pin in `build.yaml` had no effect:
