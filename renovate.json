@@ -19,6 +19,17 @@
     "labels": ["dependencies", "security"]
   },
   "labels": ["dependencies"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "cosign in connector-bump: the release and the SHA256 of its cosign-linux-amd64 in one line.",
+      "managerFilePatterns": ["/^\\.github/workflows/connector-bump\\.yml$/"],
+      "matchStrings": ["COSIGN: (?<currentValue>v[0-9.]+)@sha256:(?<currentDigest>[a-f0-9]{64})"],
+      "depNameTemplate": "sigstore/cosign",
+      "datasourceTemplate": "github-release-attachments",
+      "versioningTemplate": "semver"
+    }
+  ],
   "packageRules": [
     {
       "description": "The connector image: the connector-bump workflow repins it and cuts the release.",
