@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.38
+
+- Build on the pinned community base image 21.1.1. The pin in `build.yaml` had no effect:
+  the Supervisor does not accept a digest there and used its own default base image.
+
 ## 1.0.37
 
 - Update connector image to `sha256:805b5ca515b0bf486348cb198c2bbab688ff5b3c9b1aee46382423869e748677`.

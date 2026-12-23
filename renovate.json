@@ -19,16 +19,6 @@
     "labels": ["dependencies", "security"]
   },
   "labels": ["dependencies"],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "description": "The community add-on base, pinned by the digest of its :stable index (one digest serves both architectures).",
-      "managerFilePatterns": ["/^[^/]+/build\\.yaml$/"],
-      "matchStrings": ["(?<depName>ghcr\\.io/hassio-addons/base)@(?<currentDigest>sha256:[0-9a-f]{64})"],
-      "currentValueTemplate": "stable",
-      "datasourceTemplate": "docker"
-    }
-  ],
   "packageRules": [
     {
       "description": "The connector image: the connector-bump workflow repins it and cuts the release.",
