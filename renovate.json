@@ -36,11 +36,12 @@
       "enabled": false
     },
     {
-      "description": "The base: both architectures in one PR; Home Assistant rebuilds an add-on only on a version bump.",
+      "description": "The base: both architectures in one PR; Home Assistant rebuilds an add-on only on a version bump. ghcr.io gives no release date, and by default an update without one stays pending for good (seen 2026-12-23): timestamp-optional proposes it at once, as in apps, fleet and airlock.",
       "matchPackageNames": ["ghcr.io/hassio-addons/base"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional",
       "groupName": "add-on base image",
       "commitMessagePrefix": "addon:",
-      "prBodyNotes": ["Home Assistant rebuilds the add-on only on a new version: bump `version` in airlock-connector/config.yaml and add a CHANGELOG entry in this PR before merging."]
+      "prBodyNotes": ["Home Assistant rebuilds the add-on only on a new version: bump `version` in airlock-connector/config.yaml and add a CHANGELOG entry in this PR before merging.", "The registry gives no release date, so the waiting time did not apply: check the release's date and notes first (github.com/hassio-addons/addon-base/releases)."]
     },
     {
       "description": "The workflows' actions in one PR.",
