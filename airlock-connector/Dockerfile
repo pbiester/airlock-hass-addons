@@ -2,7 +2,7 @@
 # (multi-arch amd64+arm64, cosign-signed + Trivy-scanned by Airlock CI). A native
 # per-arch build pulls the matching platform automatically. Pinned by digest for
 # reproducible builds; the connector-bump workflow repins + releases on updates.
-FROM ghcr.io/pbiester/airlock-connector@sha256:805b5ca515b0bf486348cb198c2bbab688ff5b3c9b1aee46382423869e748677 AS connector
+FROM ghcr.io/pbiester/airlock-connector@sha256:437c441d8a720ef706f9ad7526eae33a32a1013b60ad246aab93ebf7e61a7b4e AS connector
 
 # Community add-on base (Alpine + s6-overlay v3 + bashio), one index for both
 # architectures. Pinned by digest, so a repointed tag can't swap the runtime that

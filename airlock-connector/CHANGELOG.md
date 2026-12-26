@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.40
+
+- Update connector image to `sha256:437c441d8a720ef706f9ad7526eae33a32a1013b60ad246aab93ebf7e61a7b4e`.
+
 ## 1.0.39
 
 - Update the base image to 22.0.0 (Alpine 3.25).
