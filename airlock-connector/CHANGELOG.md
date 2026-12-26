@@ -2,6 +2,11 @@
 
 ## 1.0.40
 
+- HTTPS targets: a route can go to its target over HTTPS. List such a target in
+  `allowed_targets` as `https://host:port`; entries without it still mean plain HTTP.
+- A certificate renewal whose answer gets lost (broken line, power cut) no longer locks the
+  connector out.
+- The connector stops cleanly.
 - Update connector image to `sha256:437c441d8a720ef706f9ad7526eae33a32a1013b60ad246aab93ebf7e61a7b4e`.
 
 ## 1.0.39
