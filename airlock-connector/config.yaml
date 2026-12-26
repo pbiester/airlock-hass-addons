@@ -21,7 +21,8 @@ options:
   enroll_token: ""
   poll_seconds: 30
   renew_before_days: 21
-  # The targets this connector may forward to (comma-separated host:port). A route the
+  # The targets this connector may forward to (comma-separated host:port, or
+  # https://host:port for HTTPS). A route the
   # control plane points anywhere else is not published (security audit 2026-10-01, A08).
   allowed_targets: "homeassistant:8123"
 schema:
