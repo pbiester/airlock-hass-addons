@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.41
+
+- Update connector image to `sha256:31e175bace2f9bf0b8cd974c637aeb0c3ed0fea79ec3f90ef1a9e00e7e44ca6b`.
+
 ## 1.0.40
 
 - HTTPS targets: a route can go to its target over HTTPS. List such a target in
