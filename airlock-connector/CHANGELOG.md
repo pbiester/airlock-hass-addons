@@ -2,6 +2,9 @@
 
 ## 1.0.42
 
+- The connector tells Airlock whether its tunnel is up, so Airlock warns when the tunnel
+  is down while the add-on still runs.
+- A route that Airlock's tunnel server refuses shows as down with the reason.
 - Update connector image to `sha256:62f52fb7703868a47ec80f8e130cc5f3975be150fdad172f72047ec11f383a4c`.
 
 ## 1.0.41
