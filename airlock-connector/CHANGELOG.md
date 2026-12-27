@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.43
+
+- Update connector image to `sha256:51b55e219d4eef2ec720b59f81987ecfa167b90b7c2376e677c5c267c17a453c`.
+
 ## 1.0.42
 
 - The connector tells Airlock whether its tunnel is up, so Airlock warns when the tunnel
